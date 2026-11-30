@@ -156,8 +156,8 @@ y    += v · dt_s · sin(yaw)               [m]
 
 ```bash
 # 1. 克隆
-git clone https://github.com/Www050505/www_motion_control_microros.git
-cd www_motion_control_microros
+git clone https://github.com/Www050505/www_robot.git
+cd www_robot/firmware
 
 # 2. 修改你的网络配置（src/main.cpp 第 42、45 行）
 #    agent_ip  → 运行 micro-ros-agent 的 PC 的 IP
