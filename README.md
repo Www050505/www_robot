@@ -1,4 +1,4 @@
-# 基于 micro-ROS 的差速移动机器人（端到端自主导航）
+# ROS2 自主导航机器人
 
 <p align="center">
   <img src="https://img.shields.io/badge/License-MIT-green" alt="License">
@@ -10,7 +10,7 @@
 
 一个从 **ESP32 底层固件** 到 **ROS 2 上层自主导航** 的端到端移动机器人系统。ESP32 通过 micro-ROS 经 WiFi/UDP 直接接入 ROS 2 网络，执行差速运动学逆解与双轮 PI 闭环并发布里程计；上位机基于 URDF/TF、YDLidar 与 Nav2 完成室内地图定位与自主导航。
 
-> 一句话：让一块 20 元级的 ESP32 成为 ROS 2 网络里的一等公民节点，无需串口桥接、无需上位机转发。
+ ESP32 成为 ROS 2 网络里的一等公民节点，无需串口桥接、无需上位机转发。
 
 ---
 
