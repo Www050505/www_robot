@@ -59,7 +59,7 @@ flowchart LR
 | 主控 | ESP32（240 MHz 双核，内置 WiFi） |
 | 电机 | 双直流减速电机 ×2（自带霍尔编码器，减速比 1:45） |
 | 编码器 | 11 线四倍频 = 44 脉冲/圈（PCNT 硬件正交解码） |
-| 底盘 | 轮径 65 mm，轮距 150 mm |
+| 底盘 | 轮径 65 mm，轮距 175 mm |
 | 传感器 | YDLidar 激光雷达 |
 
 ---
@@ -152,7 +152,6 @@ ros2 launch www_navigation2 navigation2.launch.py
 ## 🙏 致谢
 
 - [micro_ros_platformio](https://github.com/micro-ROS/micro_ros_platformio) — micro-ROS 的 PlatformIO 适配
-- [fishros/Esp32McpwmMotor](https://github.com/fishros/Esp32McpwmMotor)、[fishros/Esp32PcntEncoder](https://github.com/fishros/Esp32PcntEncoder) — 电机与编码器驱动
 - [鱼香ROS](https://www.fishros.com/) — 运动学与 PID 实现参考
 
 ## 📄 License
