@@ -1,4 +1,5 @@
-# ROS2 自主导航机器人
+# ROS2 自主巡航小车
+
 
 <p align="center">
   <img src="https://img.shields.io/badge/License-MIT-green" alt="License">
